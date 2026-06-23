@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shilohi Safety Nets & Invisible Grills Pune</title>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <style>
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; font-family: Arial, sans-serif; }
+        
+        /* This displays your actual website fully in the background */
+        .web-frame { width: 100%; height: 100%; border: none; }
+
+        /* Floating AR Camera Button Layer */
+        .ar-container { position: fixed; bottom: 20px; right: 20px; z-index: 9999; }
+
+        /* Invisible/hidden model viewer, only using its AR button functionality */
+        model-viewer { width: 0px; height: 0px; position: absolute; }
+
+        /* Custom Styled Floating Camera Button */
+        .custom-ar-btn {
+            background-color: #ff6600; /* Matching your orange theme */
+            color: white;
+            border: 2px solid white;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            transition: transform 0.2s;
+        }
+        .custom-ar-btn:active { transform: scale(0.9); }
+        .custom-ar-btn svg { width: 30px; height: 30px; fill: white; }
+
+        /* Small tooltip text above the button */
+        .tooltip {
+            position: absolute;
+            bottom: 75px;
+            right: 0;
+            background-color: #333;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 5px;
+            font-size: 12px;
+            white-space: nowrap;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <iframe src="https://birdsafetynetspune.in/" class="web-frame"></iframe>
+
+    <div class="ar-container">
+        <div class="tooltip">📸 Try in Your Balcony!</div>
+        
+        <model-viewer 
+            id="invisible-viewer"
+            src="https://modelviewer.dev/shared-assets/models/Astronaut.glb" 
+            ar 
+            ar-modes="webxr scene-viewer quick-look" 
+            touch-action="none">
+            
+            <button slot="ar-button" id="trigger-btn" style="display: none;"></button>
+        </model-viewer>
+
+        <button class="custom-ar-btn" onclick="document.getElementById('trigger-btn').click();">
+            <svg viewBox="0 0 24 24">
+                <path d="M4 4h3l2-2h6l2 2h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+            </svg>
+        </button>
+    </div>
+
+</body>
+</html>
